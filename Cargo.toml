@@ -1,0 +1,26 @@
+[package]
+name = "ethosfeed"
+version = "0.1.0"
+edition = "2021"
+authors = ["Jorge Andre Castro"]
+description = "Bibliothèque de classement éthique de contenu pour le projet Hodoe — privilégie la valeur relationnelle et le soutien direct plutôt que l'engagement passif."
+license = "GPL-2.0-or-later"
+repository = "https://github.com/jorgeandrecastro/ethosfeed"
+readme = "README.md"
+keywords = ["ranking", "feed", "algorithm", "ethics", "social"]
+categories = ["algorithms"]
+
+[lib]
+name = "ethosfeed"
+path = "src/lib.rs"
+
+[[example]]
+name = "custom_config"
+path = "examples/custom_config.rs"
+
+[dependencies]
+# Aucune dépendance externe : la lib repose uniquement sur std.
+
+[profile.release]
+opt-level = 3
+lto = true
