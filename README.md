@@ -43,7 +43,7 @@ let now = 1_700_000_000;
 let mut posts = MockFeedGenerator::generate_sample_posts(5, now);
 ```
 
-**2. Choisir une configuration** — la configuration par défaut convient à la plupart des cas :
+**2. Choisir une configuration**  la configuration par défaut convient à la plupart des cas :
 
 ```rust
 use ethosfeed::EthosConfig;

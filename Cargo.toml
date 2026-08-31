@@ -1,9 +1,9 @@
 [package]
 name = "ethosfeed"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 authors = ["Jorge Andre Castro"]
-description = "Bibliothèque de classement éthique de contenu pour le projet Hodoe — privilégie la valeur relationnelle et le soutien direct plutôt que l'engagement passif."
+description = "Bibliothèque de classement éthique de contenu pour le projet Hodoe  privilégie la valeur relationnelle et le soutien direct plutôt que l'engagement passif."
 license = "GPL-2.0-or-later"
 repository = "https://github.com/jorgeandrecastro/ethosfeed"
 readme = "README.md"
