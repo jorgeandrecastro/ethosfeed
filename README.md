@@ -5,7 +5,7 @@
 [![docs.rs](https://docs.rs/ethosfeed/badge.svg)](https://docs.rs/ethosfeed)
 [![License](https://img.shields.io/crates/l/ethosfeed.svg)](LICENSE)
 
-Bibliothèque de classement éthique de contenu, conçue pour le projet **Hodoe**. Elle privilégie la valeur relationnelle, le soutien direct et l'intention d'échange réel plutôt que le simple engagement passif ou le « clickbait ».
+Bibliothèque de classement éthique de contenu, conçue pour [Hodoe](https://hodoe.fr), le réseau social axé sur les connexions humaines authentiques et les échanges à valeur réelle. Elle privilégie la valeur relationnelle, le soutien direct et l'intention d'échange réel plutôt que le simple engagement passif ou le « clickbait ».
 
 ## Philosophie
 

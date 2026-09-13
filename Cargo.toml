@@ -1,6 +1,6 @@
 [package]
 name = "ethosfeed"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2021"
 authors = ["Jorge Andre Castro"]
 description = "Bibliothèque de classement éthique de contenu pour le projet Hodoe  privilégie la valeur relationnelle et le soutien direct plutôt que l'engagement passif."
